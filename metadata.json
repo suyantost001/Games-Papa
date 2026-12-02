@@ -1,0 +1,6 @@
+{
+  "name": "Kebun Ceria",
+  "description": "Game berkebun penuh warna untuk anak usia 5 tahun: tanam bibit, siram air, beri sinar matahari, dan panen buah serta bunga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

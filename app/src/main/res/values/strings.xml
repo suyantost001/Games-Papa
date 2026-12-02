@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Kebun Ceria</string>
+    <string name="nav_garden">Kebunku</string>
+    <string name="nav_basket">Keranjang</string>
+    <string name="garden_greeting">Ayo Berkebun!</string>
+    <string name="tool_seed">Bibit</string>
+    <string name="tool_water">Siram</string>
+    <string name="tool_sun">Matahari</string>
+    <string name="tool_compost">Pupuk</string>
+    <string name="seed_picker_title">Pilih Bibit Tanaman!</string>
+    <string name="seed_picker_subtitle">Ketuk gambar untuk menanam di pot ini</string>
+    <string name="tap_to_plant">Tanam!</string>
+    <string name="need_water">Haus nih!</string>
+    <string name="need_sun">Butuh sinar!</string>
+    <string name="need_shoo_bug">Ada ulat!</string>
+    <string name="ready_harvest">Panen!</string>
+    <string name="basket_title">Keranjang Panen</string>
+    <string name="stickers_title">Album Stiker Kebun</string>
+    <string name="total_harvested">Total Panen: %1$d</string>
+    <string name="sound_on">Suara Aktif</string>
+    <string name="sound_off">Suara Mati</string>
+    <string name="reset_garden">Mulai Ulang Kebun</string>
+    <string name="reset_confirm_title">Rapikan Kebun?</string>
+    <string name="reset_confirm_body">Semua pot akan dikosongkan supaya bisa menanam bibit baru lagi. Stiker kamu tetap tersimpan!</string>
+    <string name="confirm_yes">Ya, Rapikan</string>
+    <string name="confirm_no">Batal</string>
+    <string name="empty_basket_hint">Belum ada hasil panen. Ayo tanam dan rawat tanaman di kebun!</string>
+    <string name="sticker_locked">Terkunci</string>
+    <string name="sticker_unlocked">Didapat!</string>
+    <string name="close">Tutup</string>
+</resources>

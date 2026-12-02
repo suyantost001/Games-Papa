@@ -1,0 +1,25 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val SkyBlue = Color(0xFF6EC8F5)
+val SkyLight = Color(0xFFD8F3FF)
+val MeadowGreen = Color(0xFF56B847)
+val MeadowLight = Color(0xFFBDF0A8)
+val LeafDeep = Color(0xFF236D2B)
+val SunGold = Color(0xFFFFC933)
+val SunWarm = Color(0xFFFF9800)
+val CreamBg = Color(0xFFFFFDF5)
+val WarmCard = Color(0xFFFFF8E6)
+val Terracotta = Color(0xFFD66E43)
+val TerracottaDark = Color(0xFFA84D28)
+val SoilDry = Color(0xFF8C6249)
+val SoilWet = Color(0xFF533626)
+val BerryCoral = Color(0xFFFF5A67)
+val BerrySoft = Color(0xFFFFE1E4)
+val WaterBlue = Color(0xFF29B6F6)
+val WaterSoft = Color(0xFFD7F2FF)
+val TulipPurple = Color(0xFFA864FD)
+val LavenderSoft = Color(0xFFF0E4FF)
+val BarkBrown = Color(0xFF3E2A1E)
+val SoftOutline = Color(0xFFE5D8C0)
